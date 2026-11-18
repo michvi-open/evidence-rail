@@ -1,6 +1,6 @@
 {
   "name": "evidencerail",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "private": true,
   "description": "Reference validator and hashing helpers for the EvidenceRail child-safety control evidence schema.",
   "main": "src/index.js",

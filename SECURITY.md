@@ -2,7 +2,7 @@
 
 ## Supported version
 
-Security fixes are currently maintained for the latest v0.1 release-candidate line.
+Security fixes are made in the latest v0.1.x release, currently v0.1.2.
 
 ## Reporting a vulnerability
 
