@@ -33,6 +33,11 @@ which checks are and are not automated. The reference app's hash-status
 messages no longer say "hash verified" or "tamper-evident": a matching hash
 shows the record has not changed since that hash was computed, not who
 computed it. The Content-Security-Policy script hash is updated to match.
+The data model no longer says the optional `signature` field "enables
+non-repudiation": v0.1 specifies no signature algorithm or verification
+procedure, the tools do not create or verify signatures, and both signature
+fields are covered by `record_hash`. No schema, hashing or signature
+behaviour changed.
 
 No change to the schemas, record format, hashing, signatures or examples.
 Existing records and their `record_hash` values are unaffected.
