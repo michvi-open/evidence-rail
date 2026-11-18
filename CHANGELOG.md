@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.1.3
+
+Contact correction. Security reports continue to use GitHub's private
+vulnerability reporting; if that cannot be used, `SECURITY.md` now gives
+`opensource@michvi.com` as the fallback. `CODE_OF_CONDUCT.md` now offers
+`opensource@michvi.com` for conduct reports, in place of "an appropriate
+private GitHub channel". `packages/js` is version 0.1.3.
+
+No change to code, schemas, record format, hashing or example records.
+v0.1.2 was tagged but not published as a release; its changes, listed below,
+are included in v0.1.3.
+
 ## v0.1.2
 
 Documentation, licence-description and reference-app message corrections.

@@ -2,13 +2,14 @@
 
 ## Supported version
 
-Security fixes are made in the latest v0.1.x release, currently v0.1.2.
+Security fixes are made in the latest v0.1.x release, currently v0.1.3.
 
 ## Reporting a vulnerability
 
 Please do not open a public issue for a suspected security vulnerability.
 
 Use GitHub's private Security Advisory workflow for the `michvi-open/evidence-rail` repository.
+If you cannot use that workflow, email `opensource@michvi.com` instead.
 
 Include, where possible:
 

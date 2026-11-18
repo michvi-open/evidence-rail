@@ -21,7 +21,7 @@ Harassment, threats, discriminatory abuse, doxxing, deliberate disclosure of sen
 
 For security issues, use the private GitHub Security Advisory workflow described in `SECURITY.md`.
 
-For conduct issues, use GitHub's repository reporting or moderation tools, or an appropriate private GitHub channel.
+For conduct issues, use GitHub's repository reporting or moderation tools, or email `opensource@michvi.com`.
 
 Do not publish sensitive conduct reports as public issues.
 
