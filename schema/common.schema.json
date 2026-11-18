@@ -137,7 +137,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 64,
-          "description": "e.g. 'JCS-1.0' (JSON Canonicalization Scheme). Fixes how record_hash was computed."
+          "description": "Label naming the canonicalization method used for record_hash. 'JCS-1.0', as used in the examples, is an illustrative metadata label, not a claim that this implementation has been verified as RFC 8785 (JCS) compliant. The v0.1 tools do not read this field; they always compute record_hash with their own rule (recursively sorted keys, no whitespace, record_hash excluded)."
         },
         "signing_key_reference": { "type": "string", "minLength": 1, "maxLength": 256 },
         "signature": { "type": "string", "minLength": 1 },

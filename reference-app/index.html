@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- The single inline script is pinned by its SHA-256 hash. After editing the script, recompute it:
      node tests/reference-app.test.mjs prints the expected value on mismatch. No network access. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7I/l27r/H8WztZwxKM0fuPElbOLbRWS3lWducklaaWQ='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+KI7iEOMECbjF0X/oLCpx0bLJ4jTPIydJxI4aJ4I2Nc='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>EvidenceRail — Reference Tool</title>
 <style>
   :root{
@@ -810,7 +810,7 @@ async function renderChain(cer, rors){
     link.className = "integrity " + (anyMismatch ? "bad" : "ok");
     link.style.marginTop = "8px";
     link.textContent = anyMismatch
-      ? "One or more linked review records reference a different hash than this CER's current hash."
+      ? "One or more linked review records have a linked_record_hash that differs from this CER's stored record_hash."
       : "Each linked review record's linked_record_hash equals this CER's stored record_hash. This compares hash values only: it does not check linked_record_id, and it does not show when either hash was recorded.";
     container.appendChild(link);
   }

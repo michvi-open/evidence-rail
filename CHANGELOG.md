@@ -52,6 +52,16 @@ identifiers and validation behaviour are unchanged. A code comment in
 `packages/js` and the reference app no longer refers to a Python fixture
 generator that is not part of this repository.
 
+The ROR schema and data model no longer call a ROR "independently
+tamper-evident" or say its `linked_record_hash` lets a verifier "confirm the
+base record hasn't drifted"; they use the same qualified explanation as the
+CER. The chain view's mismatch message now names the CER's stored
+`record_hash`, which is what it compares. The `hash_canonicalization_method`
+descriptions say that `JCS-1.0` in the examples is an illustrative metadata
+label, not a claim of verified RFC 8785 (JCS) compliance, and that the v0.1
+tools do not read the field. Description and UI text only; record formats,
+identifiers, field values, hashing, validation and linking are unchanged.
+
 No change to the schemas, record format, hashing, signatures or examples.
 Existing records and their `record_hash` values are unaffected.
 

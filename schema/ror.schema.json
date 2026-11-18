@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://michvi.com/open-source/evidence-rail/schema/v0.1/ror.schema.json",
   "title": "Review/Outcome Record (ROR) v0.1",
-  "description": "A first-class, independently tamper-evident record linked to exactly one Control Evidence Record. Never edits the CER — only appends a related event.",
+  "description": "A first-class record linked to exactly one Control Evidence Record. Never edits the CER — only appends a related event. Like a CER, it carries its own record_hash, which supports comparison against an independently retained, trusted reference value; because records are editable and hashes can be recomputed, a record and its hash alone do not establish authenticity or historical integrity.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -32,7 +32,7 @@
     },
     "linked_record_hash": {
       "$ref": "common.schema.json#/$defs/hash",
-      "description": "The linked CER's evidence_metadata.record_hash at the time this ROR was created — lets a verifier confirm the base record hasn't drifted between the original action and the review."
+      "description": "The linked CER's evidence_metadata.record_hash as recorded in this ROR; comparing it with the CER's hash shows whether the CER presented matches the one this ROR names. It does not by itself show when either hash was recorded; because records are editable and hashes can be recomputed, a record and its hash alone do not establish authenticity or historical integrity."
     },
 
     "review_initiator": { "$ref": "common.schema.json#/$defs/reviewInitiator" },

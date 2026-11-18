@@ -95,7 +95,7 @@ This keeps the record machine-aggregable (a regulator or auditor can query on `t
 | `verifier_id` | opaque string ID | No | Entity/system attesting to the record's correctness, if distinct from the source system. |
 | `recorded_at` | ISO 8601, UTC | Yes | When the record was persisted (distinct from `timestamp`, which is when the control fired). |
 | `record_hash` | string, `<algorithm>:<digest>` (e.g. `sha256:...`) | Yes | Hash of the canonicalized record content, excluding this field itself. **Note:** schema validation checks only that this string has the right *shape* (`algorithm:hex-digest`) — it does not recompute or verify the digest. Cryptographic correctness is an implementation-level check performed by consumers, not something the schema itself can enforce. |
-| `hash_canonicalization_method` | string, versioned reference | Yes | e.g. `JCS-1.0` (JSON Canonicalization Scheme). Fixes ambiguity in how the hash is computed. |
+| `hash_canonicalization_method` | string, versioned reference | Yes | Label naming the canonicalization method used for the hash. `JCS-1.0`, as used in the examples, is an illustrative metadata label, not a claim that the v0.1 implementation has been verified as RFC 8785 (JCS) compliant. The v0.1 tools do not read this field; they always compute `record_hash` with their own rule (recursively sorted keys, no whitespace, `record_hash` excluded). |
 | `signing_key_reference` | opaque string ID | No | Reference to the key used to sign the record, if signed. Never the key material itself. |
 | `signature` | string | No | Optional. Intended to carry a detached signature over `record_hash`. v0.1 does not specify a signature algorithm or verification procedure, and the v0.1 tools do not create or verify signatures: they check only that the value is a non-empty string. `signature` and `signing_key_reference` are part of the content covered by `record_hash`, so adding or changing either one changes `record_hash`. |
 | `previous_record_hash` | string | No — see profile note | Not part of core v0.1 conformance. Belongs to an optional **Sequential Integrity Profile**: a deployment may opt into hash-chaining records within an account/session lineage for stronger sequence-integrity guarantees, but the core schema does not assume centralized or ordered persistence. A conforming implementation may emit records from multiple independent, unordered systems and still be fully valid without this field. |
@@ -130,7 +130,7 @@ A ROR always references exactly one CER. It never edits the CER; it only adds a 
 | Field | Type | Required | Notes |
 |---|---|---|---|
 | `linked_record_id` | matches a CER `record_id` | Yes | The base event this review pertains to. |
-| `linked_record_hash` | string, `<algorithm>:<digest>` | Yes | The CER's `record_hash` *at the time this ROR was created* — lets a verifier confirm the base record hasn't drifted between the original action and the review. |
+| `linked_record_hash` | string, `<algorithm>:<digest>` | Yes | The CER's `record_hash` as recorded in this ROR; comparing it with the CER's hash shows whether the CER presented matches the one this ROR names. It does not by itself show when either hash was recorded; because records are editable and hashes can be recomputed, a record and its hash alone do not establish authenticity or historical integrity. |
 
 ### 2.3 Review detail
 
