@@ -29,7 +29,10 @@ unchanged, and permissions granted under earlier versions are not affected.
 Documentation corrections: `packages/js/README.md` and `README.md` no longer
 state that `tests/validate.py` uses the same canonicalization or that the
 reference app and the Python harness have been shown to agree; they now say
-which checks are and are not automated.
+which checks are and are not automated. The reference app's hash-status
+messages no longer say "hash verified" or "tamper-evident": a matching hash
+shows the record has not changed since that hash was computed, not who
+computed it. The Content-Security-Policy script hash is updated to match.
 
 No change to the schemas, record format, hashing, signatures or examples.
 Existing records and their `record_hash` values are unaffected.

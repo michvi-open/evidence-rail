@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- The single inline script is pinned by its SHA-256 hash. After editing the script, recompute it:
      node tests/reference-app.test.mjs prints the expected value on mismatch. No network access. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-RLoLPoX4unx/IxmtCONwETROwhzJFANA8zDhrZUhG/U='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cQ7zxCTzmU+PgikrybklVuPPRJm1IGW+uYNM7pOvhms='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>EvidenceRail — Reference Tool</title>
 <style>
   :root{
@@ -693,10 +693,11 @@ async function updateLinkedCERStatus(){
     const hash = await computeRecordHash(cer);
     const matches = cer.evidence_metadata && cer.evidence_metadata.record_hash === hash;
     statusEl.innerHTML = matches
-      ? `Linked to <span class="mono">${escapeHtml(cer.record_id)}</span> — hash verified.`
+      ? `Linked to <span class="mono">${escapeHtml(cer.record_id)}</span> — its stored record_hash matches its
+         content. This shows the CER has not changed since that hash was computed, not who computed it.`
       : `Linked to <span class="mono">${escapeHtml(cer.record_id || "?")}</span> — recomputed hash does not match
-         the CER's stored record_hash. It will still be used as pasted, but flag this before treating it
-         as tamper-evident.`;
+         the CER's stored record_hash: the CER changed after its hash was computed, or the stored hash is wrong.
+         It will still be used as pasted; resolve this before relying on the link.`;
     return {cer, hash};
   } catch(e){ statusEl.textContent = "Could not parse this as JSON yet."; return null; }
 }
@@ -799,8 +800,8 @@ async function renderChain(cer, rors){
   const integrity = document.createElement("div");
   integrity.className = "integrity " + (ok ? "ok" : "bad");
   integrity.textContent = ok
-    ? "Base record hash verified — content matches what was recorded."
-    : "Base record hash does NOT match recomputed content — this record may have been altered since recording.";
+    ? "Base record hash matches its content — the record has not changed since this hash was computed. This does not show who computed it; compare with a hash obtained independently."
+    : "Base record hash does NOT match recomputed content — the record changed after its hash was computed, or the stored hash is wrong.";
   container.appendChild(integrity);
 
   if (rors.length){
