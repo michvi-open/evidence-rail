@@ -123,8 +123,8 @@ express Statement of Purpose.
 ---
 
 Scope note (not part of the CC0 legal text above): this dedication
-applies to the schema definitions (schema/), the charter (charter/), the
-data model (model/), and the example fixtures (examples/) in this
-repository. The reference implementation code (tests/, reference-app/) is
-separately licensed under Apache 2.0 — see LICENSE. See README.md for the
+applies to the schema definitions (schema/), the data model (model/),
+and the example fixtures (examples/) in this repository. The reference
+implementation code (tests/, reference-app/, packages/js/) is separately
+licensed under Apache 2.0 — see LICENSE. See README.md for the
 full split and the reasoning behind it.

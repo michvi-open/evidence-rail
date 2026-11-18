@@ -193,7 +193,7 @@
    ---
 
    Scope note (not part of the license text above): this Apache 2.0
-   license applies to the code in this repository — tests/ and
-   reference-app/. The schema definitions, charter, and data model are
-   separately dedicated to the public domain under CC0 1.0 — see
-   LICENSE-CC0 and README.md for the full split.
+   license applies to the code in this repository — tests/,
+   reference-app/ and packages/js/. The schema definitions, data model
+   and example fixtures are separately dedicated to the public domain
+   under CC0 1.0 — see LICENSE-CC0 and README.md for the full split.
