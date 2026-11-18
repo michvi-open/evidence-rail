@@ -3,9 +3,11 @@
 *Release status: v0.1.*
 
 Reference validator and hashing helpers for the EvidenceRail Child-Safety Control Evidence Schema.
-Same rules as `schema/*.schema.json`, same canonicalization as `tests/validate.py` and
-`reference-app/index.html` — this package exists so a Node project can use those rules without
-building its own copy.
+It implements the rules in `schema/*.schema.json` and the record-hash rule that
+`reference-app/index.html` also implements — this package exists so a Node project can use those
+rules without building its own copy. Its tests check the stored `record_hash` of every valid
+example; the reference app's copy of the rules is not yet compared with this package
+automatically. `tests/validate.py` checks schema validity only and does not compute hashes.
 
 Zero runtime dependencies. Uses Node's built-in `node:crypto` (via WebCrypto) for hashing and
 `node:test` for its own test suite.

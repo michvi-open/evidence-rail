@@ -105,8 +105,9 @@ what a record says and whether it's well-formed, nothing more.
 
 Its validator is a purpose-built implementation of the same rules encoded in `schema/*.schema.json`
 — not a generic JSON Schema engine — kept that way deliberately so the whole tool stays
-dependency-free, auditable in one file, and usable offline. It's cross-checked against the Python
-`jsonschema`-based harness in `tests/`; both currently agree on all fixtures in `examples/`.
+dependency-free, auditable in one file, and usable offline. The Python harness in
+`tests/validate.py` checks the same fixtures against the JSON Schemas with `jsonschema`; the two
+validators are not yet compared automatically, so a difference between them is possible.
 
 ## Status
 

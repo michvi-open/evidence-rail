@@ -21,6 +21,16 @@ the scope and non-goals references. `packages/js` is marked `private` so it
 cannot be published to npm by accident. Licence texts, licence assignments
 and copyright notices are unchanged.
 
+Licensing descriptions: the scope notes after the licence texts in `LICENSE`,
+`packages/js/LICENSE` and `LICENSE-CC0` now list `packages/js/` with the
+Apache 2.0 code and no longer mention the charter. The licence texts are
+unchanged, and permissions granted under earlier versions are not affected.
+
+Documentation corrections: `packages/js/README.md` and `README.md` no longer
+state that `tests/validate.py` uses the same canonicalization or that the
+reference app and the Python harness have been shown to agree; they now say
+which checks are and are not automated.
+
 No change to the schemas, record format, hashing, signatures or examples.
 Existing records and their `record_hash` values are unaffected.
 
