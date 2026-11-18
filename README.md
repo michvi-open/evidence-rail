@@ -42,7 +42,7 @@ evidence-rail/
 ├── packages/js/         Node package (`evidencerail`) wrapping the same validator + hash logic
 ├── CONTRIBUTING.md
 ├── LICENSE               Apache 2.0 — covers tests/, reference-app/, and packages/js/
-├── LICENSE-CC0           CC0 1.0 — covers charter/, model/, schema/, examples/
+├── LICENSE-CC0           CC0 1.0 — covers model/, schema/, examples/
 └── README.md
 ```
 
@@ -131,7 +131,7 @@ Published with support from [Michvi LLP](https://michvi.com).
 This repository is dual-licensed by directory:
 
 - **`tests/`, `reference-app/`, `packages/js/`** — [Apache License 2.0](LICENSE)
-- **`charter/`, `model/`, `schema/`, `examples/`** — [CC0 1.0 Universal](LICENSE-CC0) (public domain)
+- **`model/`, `schema/`, `examples/`** — [CC0 1.0 Universal](LICENSE-CC0) (public domain)
 
 The schema and spec are released as openly as possible on purpose — the whole point is a neutral,
 adoptable interchange format, and licensing friction on the spec itself works against that.

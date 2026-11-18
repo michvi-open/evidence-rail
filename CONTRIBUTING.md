@@ -51,6 +51,6 @@ document to change once there's real external usage to organize around.
 
 ## Licensing of contributions
 
-By contributing to `schema/`, `charter/`, `model/`, or `examples/`, you agree your contribution is
+By contributing to `schema/`, `model/`, or `examples/`, you agree your contribution is
 released under CC0 1.0 (see `LICENSE-CC0`). By contributing to `tests/`, `reference-app/`, or
 `packages/js/`, you agree your contribution is released under Apache 2.0 (see `LICENSE`).
