@@ -125,7 +125,7 @@
 
     "evidenceMetadata": {
       "type": "object",
-      "description": "Integrity block shared by CER and ROR. Every record — base or linked — is independently tamper-evident.",
+      "description": "Integrity block shared by CER and ROR. Every record — base or linked — carries its own record_hash, which supports comparison against an independently retained, trusted reference value. Because records are editable and hashes can be recomputed, a record and its hash alone do not establish authenticity or that the record is unchanged since it was first recorded.",
       "additionalProperties": false,
       "required": ["source_system_id", "recorded_at", "record_hash", "hash_canonicalization_method"],
       "properties": {

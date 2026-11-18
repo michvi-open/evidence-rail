@@ -39,6 +39,19 @@ procedure, the tools do not create or verify signatures, and both signature
 fields are covered by `record_hash`. No schema, hashing or signature
 behaviour changed.
 
+The chain view's success message now states only what it compares: each
+linked review record's `linked_record_hash` equals the CER's stored
+`record_hash`; it does not check `linked_record_id` or show when either hash
+was recorded. The `evidenceMetadata` description in
+`schema/common.schema.json` and the data model's ROR integrity sentence no
+longer call records "independently tamper-evident": a hash supports
+comparison against an independently retained, trusted reference value, and a
+record and its recomputable hash alone do not establish authenticity or
+historical integrity. Description text only; the schema's structure,
+identifiers and validation behaviour are unchanged. A code comment in
+`packages/js` and the reference app no longer refers to a Python fixture
+generator that is not part of this repository.
+
 No change to the schemas, record format, hashing, signatures or examples.
 Existing records and their `record_hash` values are unaffected.
 

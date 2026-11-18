@@ -84,10 +84,10 @@ const CONTEXT_FIELDS = {
 };
 
 // ---------------------------------------------------------------------------
-// Canonicalization + real SHA-256 (Web Crypto) — matches the Python fixture
-// generator: sorted keys, no whitespace. record_hash covers the full record
-// EXCLUDING only evidence_metadata.record_hash itself (not the whole
-// evidence_metadata block) — the spec-correct rule.
+// Canonicalization + real SHA-256 (Web Crypto): sorted keys, no whitespace.
+// record_hash covers the full record EXCLUDING only
+// evidence_metadata.record_hash itself (not the whole evidence_metadata
+// block) — the spec-correct rule.
 // ---------------------------------------------------------------------------
 function canonicalize(value){
   if (value === null || typeof value !== "object") return JSON.stringify(value);

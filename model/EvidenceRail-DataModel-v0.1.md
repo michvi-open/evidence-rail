@@ -142,7 +142,7 @@ A ROR always references exactly one CER. It never edits the CER; it only adds a 
 
 ### 2.4 Evidence metadata
 
-Same field structure as CER §1.7 (`source_system_id`, `verifier_id`, `recorded_at`, `record_hash`, `hash_canonicalization_method`, `signing_key_reference`, `signature`). A ROR is independently tamper-evident, same as a CER — it is a first-class record, not a patch.
+Same field structure as CER §1.7 (`source_system_id`, `verifier_id`, `recorded_at`, `record_hash`, `hash_canonicalization_method`, `signing_key_reference`, `signature`). A ROR carries its own `record_hash`, same as a CER — it is a first-class record, not a patch. As for a CER, the hash supports comparison against an independently retained, trusted reference value; because records are editable and hashes can be recomputed, a record and its hash alone do not establish authenticity or historical integrity.
 
 ---
 
