@@ -1,0 +1,11 @@
+{
+  "_note": "Inert test data. These strings are HTML-injection probes used only as JSON keys/values in regression tests; they must always render as escaped text. Each sets window.__erXss if it ever executes.",
+  "payloads": [
+    "<img src=x onerror=\"window.__erXss=1\">",
+    "<svg onload=window.__erXss=1>",
+    "\"><script>window.__erXss=1</script>",
+    "'><iframe srcdoc='<script>parent.__erXss=1</script>'>",
+    "</li></ul><a href=\"javascript:window.__erXss=1\">x</a>",
+    "&lt;b&gt;already-escaped&lt;/b&gt;"
+  ]
+}

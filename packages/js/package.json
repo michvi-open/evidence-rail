@@ -1,0 +1,39 @@
+{
+  "name": "evidencerail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference validator and hashing helpers for the EvidenceRail child-safety control evidence schema.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "child-safety",
+    "trust-and-safety",
+    "schema",
+    "json-schema",
+    "evidence",
+    "compliance"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michvi-open/evidence-rail.git",
+    "directory": "packages/js"
+  },
+  "homepage": "https://michvi.com/open-source/evidence-rail",
+  "bugs": {
+    "url": "https://github.com/michvi-open/evidence-rail/issues"
+  }
+}
