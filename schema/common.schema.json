@@ -67,7 +67,7 @@
         "account_reinstatement_request",
         "manual_flag"
       ],
-      "description": "Closed v0.1 vocabulary, scoped to access/account/age-state/jurisdiction/consent/circumvention conditions only (per Charter §7). Extension happens via a schema version bump, never a deployment-specific custom string."
+      "description": "Closed v0.1 vocabulary, scoped to access/account/age-state/jurisdiction/consent/circumvention conditions only. Extension happens via a schema version bump, never a deployment-specific custom string."
     },
 
     "actionType": {

@@ -1,6 +1,6 @@
 # EvidenceRail
 
-*Release status: v0.1.3 (record schema version 0.1.0).*
+*Release status: v0.1.4 (record schema version 0.1.0).*
 
 **EvidenceRail — an open schema for portable child-safety control evidence.**
 
@@ -75,11 +75,11 @@ build and install it locally exactly as an external project would:
 cd packages/js
 npm install
 npm test                              # 8/8, using the repo's own example fixtures as the oracle
-npm pack                              # produces evidencerail-0.1.3.tgz
+npm pack                              # produces evidencerail-0.1.4.tgz
 
 mkdir /tmp/evidencerail-test && cd /tmp/evidencerail-test
 npm init -y
-npm install /path/to/packages/js/evidencerail-0.1.3.tgz
+npm install /path/to/packages/js/evidencerail-0.1.4.tgz
 node -e "console.log(Object.keys(require('evidencerail')))"
 ```
 See `packages/js/README.md` for the full API.
@@ -117,7 +117,7 @@ EvidenceRail v0.1 is feature-complete for the current release scope. Further cha
 
 ## Relationship to Michvi LLP
 
-EvidenceRail is an independent open-source project. It does not disclose or implement confidential Michvi LLP advisory methods or internal systems.
+EvidenceRail is an independent open-source project, separate from Michvi LLP's confidential advisory engagements and internal methodologies.
 
 ## Attribution and Acknowledgements
 

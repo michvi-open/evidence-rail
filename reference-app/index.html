@@ -226,8 +226,9 @@
         <div class="panel">
           <h2>Linked Control Evidence Record</h2>
           <div class="sub">Paste the CER this review pertains to, or build one on the previous screen and use
-            "Use as base for a ROR". linked_record_hash is recomputed from what you paste — it is not
-            re-typed by hand.</div>
+            "Use as base for a ROR". linked_record_hash is copied from the pasted CER's stored
+            record_hash — it is not re-typed by hand. The CER's hash is also recomputed from its
+            content, and the status below says whether it matches the stored value.</div>
           <div class="field"><label>CER JSON</label>
             <textarea id="ror-linked-cer" placeholder="Paste a full Control Evidence Record JSON here…"></textarea></div>
           <div class="hint" id="ror-linked-status">No CER loaded yet.</div>

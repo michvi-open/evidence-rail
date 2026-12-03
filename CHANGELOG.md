@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.1.4
+
+Documentation corrections. The `description` text of `external_references`
+in `schema/cer.schema.json` and of `triggerType` in
+`schema/common.schema.json` no longer refers to "Charter §7"; the charter is
+not part of this repository. The data model's example for
+`age_assurance_reference` now reads "a token ID issued by an age-assurance
+provider". `packages/js` is version 0.1.4.
+
+The ROR screen of the reference app now says that `linked_record_hash` is
+copied from the pasted CER's stored `record_hash`, and that the CER's hash is
+also recomputed and compared with it; it previously said the value was
+recomputed. The data model now states that v0.1 does not specify the
+Sequential Integrity Profile's chaining rules and that the tools do not create
+or verify hash chains, only the shape of `previous_record_hash`; it speaks of
+sequence-integrity checks rather than guarantees. The README's "Relationship
+to Michvi LLP" section now describes the project as separate from Michvi
+LLP's confidential advisory engagements and internal methodologies.
+
+Description text only. The schema structure, identifiers and validation
+behaviour, the record format, hashing, signatures and example records are
+unchanged; existing records and their `record_hash` values are unaffected.
+
 ## v0.1.3
 
 Contact correction. Security reports continue to use GitHub's private

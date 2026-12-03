@@ -101,7 +101,7 @@
       "type": "array",
       "items": { "$ref": "common.schema.json#/$defs/externalReference" },
       "maxItems": 16,
-      "description": "Typed pointers to related records in other schemas (e.g. a DSA Statement-of-Reason). Linked, never merged — per Charter §7."
+      "description": "Typed pointers to related records in other schemas (e.g. a DSA Statement-of-Reason). Linked, never merged."
     }
   },
 
