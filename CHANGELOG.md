@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.1.5
+
+Copyright notice and attribution. The copyright line in `LICENSE` and
+`packages/js/LICENSE` now names Shikhar Jha, in place of "The EvidenceRail
+Contributors". The Apache 2.0 and CC0 1.0 licence terms are unchanged, and
+permissions granted under earlier versions are not affected. The README's
+attribution now reads: "EvidenceRail is an independent open-source project
+initiated and maintained by Shikhar Jha, with institutional support from
+MICHVI LLP." The README refers to the institution as "MICHVI LLP"
+throughout. `packages/js` is version 0.1.5.
+
+No change to code, schemas, record format, hashing or example records.
+v0.1.4 was tagged but not published as a release; its changes, listed below,
+are included in v0.1.5.
+
 ## v0.1.4
 
 Documentation corrections. The `description` text of `external_references`

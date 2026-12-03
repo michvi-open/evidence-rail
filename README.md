@@ -1,6 +1,6 @@
 # EvidenceRail
 
-*Release status: v0.1.4 (record schema version 0.1.0).*
+*Release status: v0.1.5 (record schema version 0.1.0).*
 
 **EvidenceRail — an open schema for portable child-safety control evidence.**
 
@@ -75,11 +75,11 @@ build and install it locally exactly as an external project would:
 cd packages/js
 npm install
 npm test                              # 8/8, using the repo's own example fixtures as the oracle
-npm pack                              # produces evidencerail-0.1.4.tgz
+npm pack                              # produces evidencerail-0.1.5.tgz
 
 mkdir /tmp/evidencerail-test && cd /tmp/evidencerail-test
 npm init -y
-npm install /path/to/packages/js/evidencerail-0.1.4.tgz
+npm install /path/to/packages/js/evidencerail-0.1.5.tgz
 node -e "console.log(Object.keys(require('evidencerail')))"
 ```
 See `packages/js/README.md` for the full API.
@@ -115,17 +115,15 @@ Data Model ✓ → Schema ✓ → Fixtures ✓ → Validator ✓ → Reference t
 
 EvidenceRail v0.1 is feature-complete for the current release scope. Further changes should be limited to verified defects, interoperability improvements, or documented release requirements.
 
-## Relationship to Michvi LLP
+## Relationship to MICHVI LLP
 
-EvidenceRail is an independent open-source project, separate from Michvi LLP's confidential advisory engagements and internal methodologies.
+EvidenceRail is an independent open-source project, separate from MICHVI LLP's confidential advisory engagements and internal methodologies.
 
 ## Attribution and Acknowledgements
 
-EvidenceRail was initiated and is maintained by Shikhar Jha as an independent open-source project.
+EvidenceRail is an independent open-source project initiated and maintained by Shikhar Jha, with institutional support from [MICHVI LLP](https://michvi.com).
 
 Special acknowledgement is extended to Ashok Kumar Jha and Vinita Jha for their continued support of the work.
-
-Published with support from [Michvi LLP](https://michvi.com).
 
 ## License
 

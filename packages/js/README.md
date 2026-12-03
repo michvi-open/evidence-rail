@@ -1,6 +1,6 @@
 # evidencerail
 
-*Release status: v0.1.4 (record schema version 0.1.0).*
+*Release status: v0.1.5 (record schema version 0.1.0).*
 
 Reference validator and hashing helpers for the EvidenceRail Child-Safety Control Evidence Schema.
 It implements the rules in `schema/*.schema.json` and the record-hash rule that
@@ -79,12 +79,12 @@ not running from inside the repo):
 # from packages/js/
 npm install
 npm test
-npm pack                              # produces evidencerail-0.1.4.tgz
+npm pack                              # produces evidencerail-0.1.5.tgz
 
 # then, in a completely separate directory:
 mkdir /tmp/evidencerail-test && cd /tmp/evidencerail-test
 npm init -y
-npm install /path/to/packages/js/evidencerail-0.1.4.tgz
+npm install /path/to/packages/js/evidencerail-0.1.5.tgz
 node -e "console.log(Object.keys(require('evidencerail')))"
 ```
 
